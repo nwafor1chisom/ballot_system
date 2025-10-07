@@ -1,0 +1,19 @@
+networks:
+  default: development
+
+  development:
+    verify: false
+
+  sepolia:
+    host: https://sepolia.infura.io/v3/9a0ad6308f4f4a9cb936060547bf7a26
+    chainid: 11155111
+    gas_price: auto
+    gas_limit: auto
+    timeout: 120
+    verify: true
+
+dotenv: .env
+
+wallets:
+  # Replace PRIVATE_KEY in your .env file with your Sepolia wallet private key
+  from_key: ${PRIVATE_KEY}
